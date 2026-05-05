@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan & Kalkulator Rumus Slovin</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #ecf0f1;
+            --text-color: #333;
+            --card-bg: #fff;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .formula-box {
+            background-color: #f8f9fa;
+            border-left: 5px solid var(--secondary-color);
+            padding: 25px 15px;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+
+        .math-formula {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6em;
+            font-family: 'Cambria Math', 'Times New Roman', Times, serif;
+            color: var(--primary-color);
+        }
+
+        .fraction {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-left: 10px;
+        }
+
+        .numerator {
+            border-bottom: 2px solid var(--primary-color);
+            padding: 0 15px;
+            width: 100%;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .denominator {
+            padding: 0 15px;
+        }
+
+        .important-note {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+            color: #856404;
+        }
+        
+        .info-note {
+            background-color: #e8f4f8;
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+
+        .calculator {
+            background-color: #e8f4f8;
+            border: 2px solid var(--secondary-color);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        .result-box {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 1.2em;
+            display: none;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Panduan & Kalkulator Rumus Slovin</h1>
+        <p>Pelajari cara menentukan ukuran sampel penelitian dengan mudah dan akurat.</p>
+    </header>
+
+    <div class="card">
+        <h2>Apa itu Rumus Slovin?</h2>
+        <p>Rumus Slovin adalah sebuah formula matematika yang digunakan dalam statistik untuk menghitung ukuran sampel minimum dari sebuah populasi yang jumlahnya diketahui. Rumus ini sangat berguna terutama ketika perilaku populasi tersebut tidak diketahui secara pasti.</p>
+    </div>
+
+    <div class="card">
+        <h2>Bentuk Rumus</h2>
+        
+        <div class="formula-box">
+            <div class="math-formula">
+                <span>n = </span>
+                <div class="fraction">
+                    <span class="numerator">N</span>
+                    <span class="denominator">1 + N &times; e<sup>2</sup></span>
+                </div>
+            </div>
+        </div>
+
+        <p><strong>Keterangan:</strong></p>
+        <ul>
+            <li><strong>n</strong> = Ukuran Sampel (jumlah responden yang dibutuhkan)</li>
+            <li><strong>N</strong> = Ukuran Populasi (jumlah total target penelitian)</li>
+            <li><strong>e</strong> = <i>Margin of Error</i> atau batas toleransi kesalahan (biasanya 5% atau 0.05, 10% atau 0.1, dst)</li>
+        </ul>
+
+        <div class="important-note">
+            <strong>Catatan Penting:</strong> Standar pembulatan untuk ukuran sampel (manusia/objek utuh) harus <strong>selalu dibulatkan ke atas</strong> (misalnya hasil perhitungan 285.1 tetap dibulatkan menjadi 286). Hal ini dilakukan agar ukuran sampel yang terambil tidak kurang dari batas representatif minimum.
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Bolehkah Mengambil Sampel Lebih Banyak?</h2>
+        <p>Jawabannya: <strong>Sangat Boleh!</strong> Hasil dari perhitungan Rumus Slovin adalah batas <strong>minimum</strong> sampel yang harus diambil. Mengambil sampel melebihi hasil perhitungan justru sering dianjurkan karena:</p>
+        <ul>
+            <li><strong>Sebagai Cadangan:</strong> Peneliti sering melebihkan sampel (misal ditambah 10%) untuk mengantisipasi kuesioner yang cacat, tidak diisi lengkap, atau ada responden yang menolak di tengah jalan.</li>
+            <li><strong>Akurasi Meningkat:</strong> Semakin banyak data yang diambil mendekati total populasi, tingkat akurasi penelitian akan semakin tinggi dan <i>margin of error</i> riil akan semakin kecil.</li>
+            <li><strong>Perhatikan Kapasitas:</strong> Pastikan saja penambahan responden ini masih sesuai dengan batas kemampuan dana, waktu, dan tenaga penelitianmu.</li>
+        </ul>
+    </div>
+
+    <div class="card calculator">
+        <h2>Kalkulator Interaktif Rumus Slovin</h2>
+        <p>Masukkan data populasi dan margin error penelitianmu untuk menghitung sampel secara otomatis.</p>
+        
+        <div class="form-group">
+            <label for="populasi">Jumlah Populasi (N):</label>
+            <input type="number" id="populasi" placeholder="Contoh: 1000" min="1">
+        </div>
+
+        <div class="form-group">
+            <label for="marginError">Margin of Error (e) dalam Persen (%):</label>
+            <input type="number" id="marginError" placeholder="Contoh: 5 untuk 5%" min="0.1" step="0.1">
+        </div>
+
+        <button onclick="hitungSlovin()">Hitung Jumlah Sampel</button>
+
+        <div id="hasilBox" class="result-box">
+            <span id="teksHasil"></span>
+        </div>
+    </div>
+</div>
+
+<script>
+    function hitungSlovin() {
+        let N = parseFloat(document.getElementById('populasi').value);
+        let e_persen = parseFloat(document.getElementById('marginError').value);
+        let hasilBox = document.getElementById('hasilBox');
+        let teksHasil = document.getElementById('teksHasil');
+
+        if (isNaN(N) || isNaN(e_persen) || N <= 0 || e_persen <= 0) {
+            hasilBox.style.display = 'block';
+            hasilBox.style.backgroundColor = '#f8d7da';
+            hasilBox.style.borderColor = '#f5c6cb';
+            hasilBox.style.color = '#721c24';
+            teksHasil.innerHTML = 'Peringatan: Harap masukkan angka populasi dan margin error yang valid!';
+            return;
+        }
+
+        let e = e_persen / 100;
+        let e_kuadrat = Math.pow(e, 2);
+        let penyebut = 1 + (N * e_kuadrat);
+        let n = N / penyebut;
+
+        // Fungsi Math.ceil() digunakan di sini untuk selalu membulatkan ke atas
+        let n_bulat = Math.ceil(n);
+        
+        // Asumsi tambahan 10% cadangan (dibulatkan ke atas juga)
+        let n_cadangan = Math.ceil(n_bulat * 1.10);
+
+        hasilBox.style.display = 'block';
+        hasilBox.style.backgroundColor = '#d4edda';
+        hasilBox.style.borderColor = '#c3e6cb';
+        hasilBox.style.color = '#155724';
+        teksHasil.innerHTML = `Berdasarkan populasi <strong>${N}</strong> dan Margin of Error <strong>${e_persen}%</strong>,<br>Hasil perhitungan awal: ${n.toFixed(2)}<br><br>Sesuai standar pembulatan sampel ke atas, jumlah minimum yang dibutuhkan adalah: <br><strong style="font-size: 1.5em;">${n_bulat}</strong> responden.<br><br><small><em>Tips: Jika ingin melebihkan 10% sebagai cadangan (buffer), kamu bisa menyebarkan kuesioner ke <strong>${n_cadangan}</strong> responden.</em></small>`;
+    }
+</script>
+
+</body>
+</html>
